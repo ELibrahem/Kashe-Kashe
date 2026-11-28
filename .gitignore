@@ -1,11 +1,27 @@
-# Nestjs specific
-/dist
-/node_modules
-/build
-/tmp
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Temporary files
+tmp/
+.temp/
+.tmp/
+
+# PostgreSQL local data
+.pgdata/
+
+# Environment variables
+.env
+.env.*
+!.env.example
 
 # Logs
-logs
+logs/
 *.log
 npm-debug.log*
 pnpm-debug.log*
@@ -13,12 +29,13 @@ yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
 
-# dotenv environment variable files
-.env
-.env.development
-.env.test
-.env.production
+# OS files
+.DS_Store
+Thumbs.db
 
-# temp directory
-.temp
-.tmp
+# IDE
+.vscode/
+.idea/
+
+# TypeScript artifacts
+*.tsbuildinfo
